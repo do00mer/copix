@@ -1,0 +1,24 @@
+{
+  "site": "vuln",
+  "description": "Ground truth for the development vulnerable lab (tests/lab/server.py, site 'vuln'). Every listed item is a deliberately planted weakness or a true observation. Matching is by module + URL path + optional param/tag/CVE; random probe tokens in URLs are ignored.",
+  "expected": [
+    {"id": "V-01", "module": "exposure", "path": "/.env", "state": "confirmed", "severity": "critical"},
+    {"id": "V-02", "module": "exposure", "path": "/.git/HEAD", "state": "confirmed"},
+    {"id": "V-03", "module": "cors", "path": "/", "tag": "cors-reflect", "state": "confirmed"},
+    {"id": "V-04", "module": "injection", "path": "/search", "param": "id", "tag": "sqli-error", "state": "confirmed"},
+    {"id": "V-05", "module": "injection", "path": "/reflect", "param": "q", "tag": "xss-reflect", "state": "confirmed"},
+    {"id": "V-06", "module": "injection", "path": "/search", "param": "id", "tag": "xss-reflect", "state": "confirmed"},
+    {"id": "V-07", "module": "injection", "path": "/ssti", "param": "name", "tag": "xss-reflect", "state": "confirmed"},
+    {"id": "V-08", "module": "injection", "path": "/ssti", "param": "name", "tag": "ssti", "state": "confirmed"},
+    {"id": "V-09", "module": "listing", "path": "/files/", "state": "confirmed"},
+    {"id": "V-10", "module": "api", "path": "/openapi.json", "tag": "api-docs", "state": "confirmed"},
+    {"id": "V-11", "module": "cms", "path": "/", "cve": "CVE-2020-35489", "state": "suspected"},
+    {"id": "V-12", "module": "cms", "path": "/", "cve": "CVE-2020-11022", "state": "suspected"},
+    {"id": "V-13", "module": "cms", "path": "/", "cve": "CVE-2020-11023", "state": "suspected"},
+    {"id": "V-14", "module": "cms", "path": "/", "cve": "CVE-2022-21661", "state": "suspected"},
+    {"id": "V-15", "module": "api", "path": "/api/users/", "tag": "unauthenticated-api", "state": "informational"},
+    {"id": "V-16", "module": "cms", "path": "/", "cve": "CVE-2019-11358", "state": "suspected"},
+    {"id": "V-17", "module": "cms", "path": "/", "cve": "CVE-2015-9251", "state": "suspected"}
+  ],
+  "forbidden": []
+}

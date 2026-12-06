@@ -1,0 +1,20 @@
+{
+  "site": "holdout",
+  "description": "Holdout lab: renamed endpoints and false-positive traps, never used to tune detectors. Measures generalization. Traps: /safe reflects HTML-encoded output (must not be confirmed XSS), /static contains the SSTI product as static content (must not be reported as SSTI), root CORS is an allowlist (must not be reported as arbitrary-origin reflection).",
+  "expected": [
+    {"id": "H-01", "module": "injection", "path": "/render", "param": "who", "tag": "xss-reflect", "state": "confirmed"},
+    {"id": "H-02", "module": "injection", "path": "/static", "param": "term", "tag": "xss-reflect", "state": "confirmed"},
+    {"id": "H-03", "module": "injection", "path": "/lookup", "param": "id", "tag": "sqli-error", "state": "confirmed"},
+    {"id": "H-04", "module": "injection", "path": "/render", "param": "who", "tag": "ssti", "state": "confirmed"},
+    {"id": "H-05", "module": "listing", "path": "/assets/", "state": "confirmed"},
+    {"id": "H-06", "module": "api", "path": "/swagger.json", "tag": "api-docs", "state": "confirmed"},
+    {"id": "H-07", "module": "exposure", "path": "/.env", "state": "confirmed", "severity": "critical"},
+    {"id": "H-08", "module": "cms", "path": "/", "cve": "CVE-2022-21661", "state": "suspected"},
+    {"id": "H-09", "module": "api", "path": "/api/items/", "tag": "unauthenticated-api", "state": "informational"}
+  ],
+  "forbidden": [
+    {"path": "/safe", "states": ["confirmed", "suspected"], "reason": "HTML-encoded reflection is not executable XSS"},
+    {"path": "/static", "tag": "ssti", "states": ["confirmed", "suspected"], "reason": "static content containing the product is not template evaluation"},
+    {"path": "/", "module": "cors", "states": ["confirmed", "suspected"], "reason": "allowlist CORS is not arbitrary-origin reflection"}
+  ]
+}

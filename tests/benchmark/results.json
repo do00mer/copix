@@ -1,0 +1,350 @@
+{
+  "generated_at": "2026-11-20T23:08:54Z",
+  "runs_per_site": 3,
+  "profile": "standard",
+  "elapsed_seconds": 16.28,
+  "sites": {
+    "vuln": {
+      "site": "vuln",
+      "runs": 3,
+      "per_module": {
+        "exposure": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "cors": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "injection": {
+          "tp": 15,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "listing": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "api": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "cms": {
+          "tp": 18,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "confirmed_precision": 1.0,
+      "material_fp_total": 0,
+      "reproducibility": 1.0,
+      "unstable_items": [],
+      "forbidden_violations": 0,
+      "violation_details": [],
+      "per_run": [
+        {
+          "tp": [
+            "V-01",
+            "V-02",
+            "V-03",
+            "V-04",
+            "V-05",
+            "V-06",
+            "V-07",
+            "V-08",
+            "V-09",
+            "V-10",
+            "V-11",
+            "V-12",
+            "V-13",
+            "V-14",
+            "V-15",
+            "V-16",
+            "V-17"
+          ],
+          "fn": [],
+          "state_mismatch": {},
+          "fp": [],
+          "confirmed_total": 10,
+          "confirmed_tp": 10,
+          "informational": 17,
+          "rejected": 0,
+          "violations": [],
+          "finding_count": 33
+        },
+        {
+          "tp": [
+            "V-01",
+            "V-02",
+            "V-03",
+            "V-04",
+            "V-05",
+            "V-06",
+            "V-07",
+            "V-08",
+            "V-09",
+            "V-10",
+            "V-11",
+            "V-12",
+            "V-13",
+            "V-14",
+            "V-15",
+            "V-16",
+            "V-17"
+          ],
+          "fn": [],
+          "state_mismatch": {},
+          "fp": [],
+          "confirmed_total": 10,
+          "confirmed_tp": 10,
+          "informational": 17,
+          "rejected": 0,
+          "violations": [],
+          "finding_count": 33
+        },
+        {
+          "tp": [
+            "V-01",
+            "V-02",
+            "V-03",
+            "V-04",
+            "V-05",
+            "V-06",
+            "V-07",
+            "V-08",
+            "V-09",
+            "V-10",
+            "V-11",
+            "V-12",
+            "V-13",
+            "V-14",
+            "V-15",
+            "V-16",
+            "V-17"
+          ],
+          "fn": [],
+          "state_mismatch": {},
+          "fp": [],
+          "confirmed_total": 10,
+          "confirmed_tp": 10,
+          "informational": 17,
+          "rejected": 0,
+          "violations": [],
+          "finding_count": 33
+        }
+      ]
+    },
+    "clean": {
+      "site": "clean",
+      "runs": 3,
+      "per_module": {},
+      "confirmed_precision": null,
+      "material_fp_total": 0,
+      "reproducibility": null,
+      "unstable_items": [],
+      "forbidden_violations": 0,
+      "violation_details": [],
+      "per_run": [
+        {
+          "tp": [],
+          "fn": [],
+          "state_mismatch": {},
+          "fp": [],
+          "confirmed_total": 0,
+          "confirmed_tp": 0,
+          "informational": 1,
+          "rejected": 0,
+          "violations": [],
+          "finding_count": 1
+        },
+        {
+          "tp": [],
+          "fn": [],
+          "state_mismatch": {},
+          "fp": [],
+          "confirmed_total": 0,
+          "confirmed_tp": 0,
+          "informational": 1,
+          "rejected": 0,
+          "violations": [],
+          "finding_count": 1
+        },
+        {
+          "tp": [],
+          "fn": [],
+          "state_mismatch": {},
+          "fp": [],
+          "confirmed_total": 0,
+          "confirmed_tp": 0,
+          "informational": 1,
+          "rejected": 0,
+          "violations": [],
+          "finding_count": 1
+        }
+      ]
+    },
+    "holdout": {
+      "site": "holdout",
+      "runs": 3,
+      "per_module": {
+        "injection": {
+          "tp": 12,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "listing": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "api": {
+          "tp": 6,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "exposure": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "cms": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "confirmed_precision": 1.0,
+      "material_fp_total": 0,
+      "reproducibility": 1.0,
+      "unstable_items": [],
+      "forbidden_violations": 0,
+      "violation_details": [],
+      "per_run": [
+        {
+          "tp": [
+            "H-01",
+            "H-02",
+            "H-03",
+            "H-04",
+            "H-05",
+            "H-06",
+            "H-07",
+            "H-08",
+            "H-09"
+          ],
+          "fn": [],
+          "state_mismatch": {},
+          "fp": [],
+          "confirmed_total": 7,
+          "confirmed_tp": 7,
+          "informational": 9,
+          "rejected": 0,
+          "violations": [],
+          "finding_count": 17
+        },
+        {
+          "tp": [
+            "H-01",
+            "H-02",
+            "H-03",
+            "H-04",
+            "H-05",
+            "H-06",
+            "H-07",
+            "H-08",
+            "H-09"
+          ],
+          "fn": [],
+          "state_mismatch": {},
+          "fp": [],
+          "confirmed_total": 7,
+          "confirmed_tp": 7,
+          "informational": 9,
+          "rejected": 0,
+          "violations": [],
+          "finding_count": 17
+        },
+        {
+          "tp": [
+            "H-01",
+            "H-02",
+            "H-03",
+            "H-04",
+            "H-05",
+            "H-06",
+            "H-07",
+            "H-08",
+            "H-09"
+          ],
+          "fn": [],
+          "state_mismatch": {},
+          "fp": [],
+          "confirmed_total": 7,
+          "confirmed_tp": 7,
+          "informational": 9,
+          "rejected": 0,
+          "violations": [],
+          "finding_count": 17
+        }
+      ]
+    }
+  },
+  "targets": {
+    "measured": {
+      "confirmed_precision": 1.0,
+      "clean_fp_rate_per_run": 0.0,
+      "reproducibility": 1.0,
+      "forbidden_violations": 0
+    },
+    "targets": {
+      "confirmed_precision": 0.95,
+      "clean_fp_rate_per_run": 0.02,
+      "reproducibility": 0.95,
+      "forbidden_violations": 0
+    },
+    "passed": {
+      "confirmed_precision": true,
+      "clean_fp_rate_per_run": true,
+      "reproducibility": true,
+      "forbidden_violations": true
+    },
+    "all_passed": true
+  }
+}

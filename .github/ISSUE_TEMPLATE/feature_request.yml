@@ -1,0 +1,22 @@
+name: Feature request
+description: Suggest a safe, scoped improvement
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem to solve
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+    validations:
+      required: true
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety
+      options:
+        - label: This proposal respects explicit authorization, scope enforcement, and non-destructive testing.
+          required: true

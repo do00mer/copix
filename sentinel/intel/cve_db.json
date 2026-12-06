@@ -1,0 +1,211 @@
+{
+  "schema": 2,
+  "updated": "2026-11-20",
+  "staleness_policy_days": 180,
+  "sources": {
+    "NVD": "https://nvd.nist.gov/",
+    "CISA KEV": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+    "GHSA": "https://github.com/advisories"
+  },
+  "note": "Curated offline subset for version matching, cross-referenced against NVD, CISA KEV and the GitHub Advisory Database. A version match is only an indicator; it is never proof of exploitability on the assessed target. KEV flags mean the CVE is known to be exploited in the wild, not that this target is exploited.",
+  "entries": [
+    {
+      "product": "wordpress-core",
+      "name": "WordPress core",
+      "cve": "CVE-2022-21661",
+      "cvss": 7.5,
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N",
+      "published": "2022-01-06",
+      "source": "NVD",
+      "kev": false,
+      "summary": "WordPress before 5.8.3 allows SQL injection via certain WP_Query usage in plugins or themes.",
+      "affected": [{"gte": "0", "lt": "5.8.3"}],
+      "fixed": "5.8.3",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-21661",
+      "references": [{"source": "NVD", "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-21661"}]
+    },
+    {
+      "product": "contact-form-7",
+      "name": "Contact Form 7 plugin",
+      "cve": "CVE-2020-35489",
+      "cvss": 9.8,
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "published": "2020-12-17",
+      "source": "NVD",
+      "kev": false,
+      "summary": "The Contact Form 7 WordPress plugin before 5.3.2 allows unrestricted file uploads via filenames containing special characters.",
+      "affected": [{"lt": "5.3.2"}],
+      "fixed": "5.3.2",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-35489",
+      "references": [{"source": "NVD", "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-35489"}]
+    },
+    {
+      "product": "jquery",
+      "name": "jQuery",
+      "cve": "CVE-2020-11022",
+      "cvss": 6.1,
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "published": "2020-04-29",
+      "source": "NVD",
+      "kev": false,
+      "ghsa": "GHSA-gxr4-xjj5-5px2",
+      "summary": "jQuery before 3.5.0 may execute untrusted HTML passed to DOM manipulation methods (htmlPrefilter).",
+      "affected": [{"gte": "1.0.3", "lt": "3.5.0"}],
+      "fixed": "3.5.0",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-11022",
+      "references": [
+        {"source": "NVD", "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-11022"},
+        {"source": "GHSA", "url": "https://github.com/advisories/GHSA-gxr4-xjj5-5px2"}
+      ]
+    },
+    {
+      "product": "jquery",
+      "name": "jQuery",
+      "cve": "CVE-2020-11023",
+      "cvss": 6.1,
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "published": "2020-04-29",
+      "source": "NVD",
+      "kev": false,
+      "ghsa": "GHSA-jpcq-cgw6-v4j6",
+      "summary": "jQuery before 3.5.0 may execute untrusted HTML in self-closing HTML elements.",
+      "affected": [{"gte": "1.0.3", "lt": "3.5.0"}],
+      "fixed": "3.5.0",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-11023",
+      "references": [
+        {"source": "NVD", "url": "https://nvd.nist.gov/vuln/detail/CVE-2020-11023"},
+        {"source": "GHSA", "url": "https://github.com/advisories/GHSA-jpcq-cgw6-v4j6"}
+      ]
+    },
+    {
+      "product": "jquery",
+      "name": "jQuery",
+      "cve": "CVE-2019-11358",
+      "cvss": 6.1,
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "published": "2019-04-10",
+      "source": "NVD",
+      "kev": false,
+      "ghsa": "GHSA-6c3j-c64m-qhgq",
+      "summary": "jQuery before 3.4.0 mishandles jQuery.extend(true, {}, ...) allowing Object.prototype pollution when an unsanitized source object contains an enumerable __proto__ property.",
+      "affected": [{"lt": "3.4.0"}],
+      "fixed": "3.4.0",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-11358",
+      "references": [
+        {"source": "NVD", "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-11358"},
+        {"source": "GHSA", "url": "https://github.com/advisories/GHSA-6c3j-c64m-qhgq"}
+      ]
+    },
+    {
+      "product": "jquery",
+      "name": "jQuery",
+      "cve": "CVE-2015-9251",
+      "cvss": 6.1,
+      "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "published": "2018-01-18",
+      "source": "NVD",
+      "kev": false,
+      "summary": "jQuery before 3.0.0 executes cross-domain ajax responses with a text/javascript content type even when no dataType option was specified, enabling cross-site scripting.",
+      "affected": [{"lt": "3.0.0"}],
+      "fixed": "3.0.0",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-9251",
+      "references": [{"source": "NVD", "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-9251"}]
+    },
+    {
+      "product": "jquery-ui",
+      "name": "jQuery UI",
+      "cve": "CVE-2022-31160",
+      "cvss": 6.1,
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "published": "2022-09-15",
+      "source": "NVD",
+      "kev": false,
+      "summary": "jQuery UI before 1.13.2 contains a cross-site scripting issue in the dialog component.",
+      "affected": [{"lt": "1.13.2"}],
+      "fixed": "1.13.2",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-31160",
+      "references": [{"source": "NVD", "url": "https://nvd.nist.gov/vuln/detail/CVE-2022-31160"}]
+    },
+    {
+      "product": "jquery-ui",
+      "name": "jQuery UI",
+      "cve": "CVE-2021-41184",
+      "cvss": 6.1,
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:C/C:L/I:L/A:N",
+      "published": "2021-10-25",
+      "source": "NVD",
+      "kev": false,
+      "summary": "jQuery UI before 1.13.0 accepts untrusted values for the `of` option of the .position() utility, which may lead to cross-site scripting.",
+      "affected": [{"lt": "1.13.0"}],
+      "fixed": "1.13.0",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-41184",
+      "references": [{"source": "NVD", "url": "https://nvd.nist.gov/vuln/detail/CVE-2021-41184"}]
+    },
+    {
+      "product": "drupal-core",
+      "name": "Drupal core",
+      "cve": "CVE-2018-7600",
+      "cvss": 9.8,
+      "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "published": "2018-03-29",
+      "source": "NVD",
+      "kev": true,
+      "summary": "Drupal 7.x before 7.58 and 8.x before 8.5.1 allow remote code execution via crafted requests (Drupalgeddon2).",
+      "affected": [{"gte": "7.0", "lt": "7.58"}, {"gte": "8.0", "lt": "8.5.1"}],
+      "fixed": "7.58 / 8.5.1",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-7600",
+      "references": [
+        {"source": "NVD", "url": "https://nvd.nist.gov/vuln/detail/CVE-2018-7600"},
+        {"source": "CISA KEV", "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"}
+      ]
+    },
+    {
+      "product": "drupal-core",
+      "name": "Drupal core",
+      "cve": "CVE-2019-6340",
+      "cvss": 9.8,
+      "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "published": "2019-02-21",
+      "source": "NVD",
+      "kev": false,
+      "summary": "Drupal core 8.5.x before 8.5.11 and 8.6.x before 8.6.10 allows remote code execution through the REST module when PATCH requests are accepted and a field type does not properly sanitize non-form input.",
+      "affected": [{"gte": "8.5.0", "lt": "8.5.11"}, {"gte": "8.6.0", "lt": "8.6.10"}],
+      "fixed": "8.5.11 / 8.6.10",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-6340",
+      "references": [{"source": "NVD", "url": "https://nvd.nist.gov/vuln/detail/CVE-2019-6340"}]
+    },
+    {
+      "product": "joomla-core",
+      "name": "Joomla core",
+      "cve": "CVE-2015-8562",
+      "cvss": 9.8,
+      "cvss_vector": "CVSS:3.0/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+      "published": "2015-12-14",
+      "source": "NVD",
+      "kev": true,
+      "summary": "Joomla before 3.4.6 allows remote code execution via specially crafted HTTP requests (user-agent based).",
+      "affected": [{"lt": "3.4.6"}],
+      "fixed": "3.4.6",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-8562",
+      "references": [
+        {"source": "NVD", "url": "https://nvd.nist.gov/vuln/detail/CVE-2015-8562"},
+        {"source": "CISA KEV", "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"}
+      ]
+    },
+    {
+      "product": "joomla-core",
+      "name": "Joomla core",
+      "cve": "CVE-2023-23752",
+      "cvss": 5.3,
+      "cvss_vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N",
+      "published": "2023-02-16",
+      "source": "NVD",
+      "kev": false,
+      "summary": "Joomla 4.0.0 through 4.2.7 has an improper access check on webservice endpoints that can expose sensitive configuration information to unauthenticated requests.",
+      "affected": [{"gte": "4.0.0", "lt": "4.2.8"}],
+      "fixed": "4.2.8",
+      "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-23752",
+      "references": [{"source": "NVD", "url": "https://nvd.nist.gov/vuln/detail/CVE-2023-23752"}]
+    }
+  ]
+}

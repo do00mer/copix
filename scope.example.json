@@ -1,0 +1,12 @@
+{
+  "allowed_hosts": ["example.com", "*.example.com"],
+  "allowed_schemes": ["https"],
+  "allowed_ports": [443],
+  "allowed_paths": ["/"],
+  "denied_paths": ["/admin/delete", "/logout", "/api/v1/billing"],
+  "allowed_ip_ranges": [],
+  "allow_private_networks": false,
+  "requests_per_second": 2.0,
+  "max_requests": 150,
+  "timeout_seconds": 8.0
+}

@@ -1,0 +1,6 @@
+{
+  "site": "clean",
+  "description": "Ground truth for the clean control lab. No material finding (confirmed or suspected) may be produced. Informational observations of real configuration (e.g. missing HSTS on plain HTTP) are legitimate and tracked separately, not counted as false positives.",
+  "expected": [],
+  "forbidden": []
+}

@@ -1,0 +1,9 @@
+{
+  "program_name": "Replace with the authorized program name",
+  "allowed_hosts": [
+    "example.com",
+    "www.example.com"
+  ],
+  "policy_url": "https://example.com/security",
+  "notes": "Placeholders only. Replace with exact hostnames explicitly listed as in-scope by the program."
+}

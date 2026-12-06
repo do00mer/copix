@@ -1,0 +1,1 @@
+"""Permanent benchmark suite (see BENCHMARK_METHODOLOGY.md)."""
