@@ -4,10 +4,8 @@
 assessment. v3.0 is evidence-driven: every finding carries redacted, append-only evidence; suspected
 issues are re-checked by an **independent** verification engine; confidence, severity, verification
 state, exploitability and coverage are kept separate; and the UI is fully bilingual
-(Arabic RTL / English LTR) with Simple and Technical views, remediation guidance and rescan comparison.
-
-> **الاستخدام المصرح فقط.** لا تشغّل هذه الأداة إلا على أنظمة تملكها أو لديك تصريح كتابي صريح
-> بتقييمها. الأداة غير تدميرية بطبيعتها، لكن سوء الاستخدام مسؤولية المشغّل.
+(Arabic RTL / English LTR) with Simple and Technical views, remediation guidance and rescan comparisons
+**
 >
 > **Authorized use only.** Run Vulnexa AI only against systems you own or are explicitly authorized
 > in writing to assess. The engine is non-destructive by design; misuse is the operator's responsibility.
