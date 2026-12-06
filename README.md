@@ -1,6 +1,6 @@
 # Copix AI v3.0 - · Evidence-driven security assessment
 
-**Vulnexa AI** (formerly Sentinel AI) is a local-first, AI-assisted platform for **authorized** web application security
+**Copix AI** (formerly Sentinel AI) is a local-first, AI-assisted platform for **authorized** web application security
 assessment. v3.0 is evidence-driven: every finding carries redacted, append-only evidence; suspected
 issues are re-checked by an **independent** verification engine; confidence, severity, verification
 state, exploitability and coverage are kept separate; and the UI is fully bilingual
